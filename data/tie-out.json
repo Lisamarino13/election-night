@@ -1,13 +1,13 @@
 {
- "checked_at": "2026-12-04T20:37:44+00:00",
+ "checked_at": "2026-12-04T21:07:46+00:00",
  "uf_file_modified": "Wed, 11 Nov 2026 18:42:57 GMT",
- "board_total": 26708182,
+ "board_total": 26713433,
  "uf_total": 26779303,
  "behind_states": [
   "MI"
  ],
  "behind_ballots": 131284,
- "ties_out": 11,
+ "ties_out": 10,
  "checked": 13,
  "note": "Each state against the UF Election Lab's national row, which is independent of how this board collects. BEHIND means this board is stale, not that the sources disagree - a count cannot fall as time passes.",
  "states": {
@@ -52,11 +52,11 @@
    "source": "UF"
   },
   "ME": {
-   "board": 311329,
+   "board": 316580,
    "uf": 309351,
-   "gap": -1978,
-   "verdict": "ties out",
-   "as_of": "11-3-26",
+   "gap": -7229,
+   "verdict": "ours is newer",
+   "as_of": null,
    "source": "direct"
   },
   "MI": {

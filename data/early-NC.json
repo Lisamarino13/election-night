@@ -3,7 +3,7 @@
  "unit": "county",
  "election": "2026 General",
  "as_of": "2026-12-16",
- "fetched": "2026-12-16T16:07:36+00:00",
+ "fetched": "2026-12-16T16:37:48+00:00",
  "rows": 2905541,
  "in_person": true,
  "counties": {
@@ -2433,8 +2433,5 @@
   "outstanding": null
  },
  "source": "https://s3.amazonaws.com/dl.ncsbe.gov/ENRS/2026_11_03/absentee_20261103.zip",
- "outstanding_available": false,
- "notes": {
-  "restructured": "A stream is smaller than last recorded because the source changed how it divides them, not because ballots were lost: the combined total went from 2,837,522 to 2,837,529. mail_returned was 108,696, now 108,658; returned was 108,696, now 108,658"
- }
+ "outstanding_available": false
 }

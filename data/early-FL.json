@@ -2,10 +2,10 @@
  "state": "FL",
  "unit": "county",
  "election": "2026 General",
- "fetched": "2026-12-17T03:37:05+00:00",
+ "fetched": "2026-12-17T04:07:05+00:00",
  "compiled": {
-  "outstanding": "12/15/2026 11:00PM",
-  "returned": "12/15/2026 11:00PM",
+  "outstanding": "11/18/2026 11:01AM",
+  "returned": "11/18/2026 11:01AM",
   "in_person": "11/03/2026 11:02AM"
  },
  "counties": {
@@ -161,17 +161,17 @@
   },
   "Broward": {
    "outstanding": {
-    "R": 3671,
-    "D": 7445,
-    "NPA": 4988,
-    "O": 486,
-    "total": 16590
+    "R": 1918,
+    "D": 4210,
+    "NPA": 2368,
+    "O": 220,
+    "total": 8716
    },
    "returned": {
-    "R": 28682,
-    "D": 90252,
-    "NPA": 33227,
-    "O": 3162,
+    "R": 28681,
+    "D": 90260,
+    "NPA": 33235,
+    "O": 3147,
     "total": 155323
    },
    "early_in_person": {
@@ -2023,23 +2023,23 @@
  "in_person": true,
  "outstanding_available": true,
  "notes": {
-  "mixed_days": "Florida publishes these files on separate schedules and they are a day apart right now, so the total early vote spans two: in_person compiled 11/03/2026, outstanding compiled 12/15/2026, returned compiled 12/15/2026. The figure is dated by the OLDEST of them, which is the day every part of it is good through."
+  "mixed_days": "Florida publishes these files on separate schedules and they are a day apart right now, so the total early vote spans two: in_person compiled 11/03/2026, outstanding compiled 11/18/2026, returned compiled 11/18/2026. The figure is dated by the OLDEST of them, which is the day every part of it is good through."
  },
  "mixed_days": true,
  "as_of": "2026-11-03",
  "state_totals": {
   "outstanding": {
-   "R": 127656,
-   "D": 155190,
-   "NPA": 93138,
-   "O": 11948,
-   "total": 387932
+   "R": 125903,
+   "D": 151955,
+   "NPA": 90518,
+   "O": 11682,
+   "total": 380058
   },
   "returned": {
-   "R": 725142,
-   "D": 885894,
-   "NPA": 417849,
-   "O": 51849,
+   "R": 725141,
+   "D": 885902,
+   "NPA": 417857,
+   "O": 51834,
    "total": 2080734
   },
   "early_in_person": {

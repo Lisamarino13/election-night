@@ -1,7 +1,7 @@
 {
- "ran_at": "2026-12-21T18:38:29Z",
+ "ran_at": "2026-12-21T19:16:29Z",
  "host": "dopple-cron",
- "status": "ok",
- "failed": "",
+ "status": "collectors-failed",
+ "failed": " me_absentee.py",
  "note": "Written by publish.sh on every run, even when no figure changed. If ran_at stops advancing the collector has stopped, which is not the same as the numbers not moving."
 }
